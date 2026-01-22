@@ -1,0 +1,32 @@
+{
+  "name": "telegram-property-maintenance-bot",
+  "version": "1.0.0",
+  "description": "Telegram chatbot for property maintenance with AI-powered image analysis",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "telegram",
+    "chatbot",
+    "property-maintenance",
+    "gemini-ai",
+    "mongodb",
+    "airtable"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "airtable": "^0.12.2",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.1.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
